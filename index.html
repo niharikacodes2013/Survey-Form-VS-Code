@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Survey Forms</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <h1 id="title">Favorite Music Survey</h1>
+    <p id="description">Music connects us all,    Tell us what you jam to, your favorite artists, and where you vibe with your playlists. Let’s find out what everyone’s music taste looks like!</p>
+    <form id="survey-form">
+      <fieldset id="basic">
+      <!--Basic Information-->
+        <legend>Basic Information</legend>
+        <!--Name-->
+        <label id="name-label" for="name">Name: </label>
+        <input type="text" name="name" id="name" placeholder="eg.acbd..." required><br>
+        <!--Email-->
+        <label id="email-label" for="email">Email: </label>
+        <input type="email" name="email" id="email" placeholder="eg.abcd@gmail.com" required><br>
+        <!--Age-->
+        <label id="number-label" for="number">Age: </label>
+        <input id="number" type="number" min="10" max="120" placeholder="eg.18"><br>
+        <!--Genre-->
+            <label for="genre">Favorite Music Genre:</label>
+            <select id="dropdown" name="genre:">
+            <option disabled selected>Select a genre</option>
+            <option>Pop</option>
+            <option>Jazz</option>
+            <option>Classical</option>
+            <option>Rap</option>
+            <option>Indie</option>
+            <option>Country</option>
+            <option>EDM</option>
+            <option>Other</option>
+            </select><br>
+      </fieldset>
+      <fieldset>
+        <legend>Which platform do you use most?</legend>
+            <label for="instagram"></label><input type="radio" id="instagram" name="platform" value="Instagram">Spotify</label>
+
+            <label for="youtube"></label><input type="radio" id="youtube" name="platform" value="YouTube">YouTube</label>
+            
+            <label for="spotify"></label><input type="radio" id="spotify" name="platform" value="Spotify">Jio Saavan</label>
+            
+            <label for="other"></label><input type="radio" id="other" name="platform" value="Other">Other</label>
+      </fieldset>
+      <fieldset>
+        <legend>Fav Artist/Band</legend>
+        <input type="text" id="artist" name="artist" placeholder="e.g., BTS, Billie Eilish, etc.">      
+      </fieldset>
+      <fieldset>
+        <legend>When do you usually listen to music? (Select all that apply)</legend>
+        <label><input type="checkbox" name="time" value="Morning" /> Morning</label>
+        <label><input type="checkbox" name="time" value="While studying" /> While studying</label>
+        <label><input type="checkbox" name="time" value="Before bed" /> Before bed</label>
+        <label><input type="checkbox" name="time" value="During workout" /> During workout</label>
+      </fieldset>
+      <fieldset>
+        <legend>What does music mean to you?</legend>
+        <textarea id="thoughts" name="thoughts" rows="4" placeholder="Write your thoughts here..."></textarea>
+      </fieldset>
+      <button id="submit" type="submit">Submit</button>
+      </form>
+    </body>
+</html>
